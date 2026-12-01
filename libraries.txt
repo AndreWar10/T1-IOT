@@ -1,0 +1,3 @@
+# Bibliotecas do projeto (Wokwi)
+PubSubClient
+DHT sensor library for ESPx

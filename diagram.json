@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "author": "Camara Fria IoT",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -105.3, "left": -168.6, "attrs": { "temperature": "4", "humidity": "85" } },
+    { "type": "wokwi-slide-switch", "id": "porta", "top": 168.4, "left": -150.5, "attrs": { "value": "0" } },
+    { "type": "wokwi-relay-module", "id": "rele", "top": -86.2, "left": 192, "attrs": {} },
+    { "type": "wokwi-buzzer", "id": "buzzer", "top": 40.8, "left": 222.6, "attrs": { "volume": "0.2" } },
+    { "type": "wokwi-led", "id": "luz", "top": 150, "left": 234.2, "attrs": { "color": "yellow", "label": "Luz interna" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 205.55, "left": 153.6, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+
+    [ "dht1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "dht1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "dht1:SDA", "esp:15", "green", [ "v0" ] ],
+
+    [ "porta:2", "esp:4", "orange", [ "v0" ] ],
+    [ "porta:1", "esp:GND.1", "black", [ "v0" ] ],
+    [ "porta:3", "esp:3V3", "red", [ "v0" ] ],
+
+    [ "rele:VCC", "esp:5V", "red", [ "v0" ] ],
+    [ "rele:GND", "esp:GND.2", "black", [ "v0" ] ],
+    [ "rele:IN", "esp:26", "blue", [ "v0" ] ],
+
+    [ "buzzer:2", "esp:27", "purple", [ "v0" ] ],
+    [ "buzzer:1", "esp:GND.2", "black", [ "v0" ] ],
+
+    [ "esp:18", "r1:1", "yellow", [ "v0" ] ],
+    [ "r1:2", "luz:A", "yellow", [ "v0" ] ],
+    [ "luz:C", "esp:GND.3", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
