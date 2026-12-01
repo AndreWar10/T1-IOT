@@ -42,7 +42,6 @@ O ESP32 usa a biblioteca **PubSubClient** e se conecta ao broker do Blynk (`ny3.
 - `diagram.json`: circuito do Wokwi
 - `libraries.txt`: bibliotecas (PubSubClient, DHT sensor library for ESPx)
 - `prints/`: prints do Wokwi e do Blynk
-- `gerar_relatorio.py`: script que gera o relatório em PDF
 
 ## Rodando
 
