@@ -5,9 +5,7 @@ Aluno: **André Guerra Santos**.
 
 Sistema para monitorar e controlar uma câmara fria (alimentos, vacinas e medicamentos), prototipado no **Wokwi** com **ESP32**. Os dados vão para o **Blynk IoT** por **MQTT**.
 
-📄 Relatório completo: [Relatorio_Camara_Fria_IoT.pdf](Relatorio_Camara_Fria_IoT.pdf)
-
-![Circuito no Wokwi](prints/wokwi_circuito.jpg)
+📄 Relatório completo (com os prints do Wokwi e do Blynk): [Relatorio_Camara_Fria_IoT.pdf](Relatorio_Camara_Fria_IoT.pdf)
 
 ## Como funciona
 
@@ -34,14 +32,12 @@ O ESP32 usa a biblioteca **PubSubClient** e se conecta ao broker do Blynk (`ny3.
 | `downlink/ds/Setpoint` | Blynk → ESP32 | Temperatura alvo |
 | `get/ds` | ESP32 → Blynk | Pede os últimos valores ao conectar |
 
-![Dashboard Blynk](prints/blynk_dashboard.jpg)
-
 ## Arquivos
 
 - `sketch.ino`: firmware do ESP32
 - `diagram.json`: circuito do Wokwi
 - `libraries.txt`: bibliotecas (PubSubClient, DHT sensor library for ESPx)
-- `prints/`: prints do Wokwi e do Blynk
+- `Relatorio_Camara_Fria_IoT.pdf`: relatório técnico
 
 ## Rodando
 
